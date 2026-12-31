@@ -85,6 +85,7 @@ let s:blue_purple = s:colors.blue_purple
 let s:cyan = s:colors.cyan
 let s:white = s:colors.white
 let s:black = s:colors.black
+let s:dark_black = s:colors.dark_black " Slightly darker than the background
 let s:visual_black = s:colors.visual_black " Black out selected text in 16-color visual mode
 let s:comment_grey = s:colors.comment_grey
 let s:gutter_fg_grey = s:colors.gutter_fg_grey
@@ -321,6 +322,7 @@ call s:h("jsonSemicolonError", { "fg": s:red, "gui": "reverse" })
 call s:h("markdownCode", { "fg": s:green })
 call s:h("markdownCodeBlock", { "fg": s:green })
 call s:h("markdownCodeDelimiter", { "fg": s:green })
+call s:h("MarkdownCodeBg", { "bg": s:dark_black })
 call s:h("markdownHeadingDelimiter", { "fg": s:red })
 call s:h("markdownRule", { "fg": s:comment_grey })
 call s:h("markdownHeadingRule", { "fg": s:comment_grey })
